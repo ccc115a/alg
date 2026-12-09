@@ -1,0 +1,6 @@
+name = "week14-lean"
+version = "0.1.0"
+defaultTargets = ["LambdaCalculus"]
+
+[[lean_lib]]
+name = "LambdaCalculus"
